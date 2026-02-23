@@ -1,0 +1,52 @@
+# robots.txt для TOP KART картинг в Краснодаре
+# Оптимизирован для индексации поисковыми системами
+
+# Правила для всех поисковых систем
+User-agent: *
+Allow: /
+Allow: .js$
+Allow: .css$
+Allow: .jpg$
+Allow: .jpeg$
+Allow: .png$
+Allow: .gif$
+Allow: .pdf$
+
+# Забрещаем индексацию вспомогательных параметров
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*?*
+Disallow: /*#
+
+# Указываем на sitemap
+Sitemap: https://topkart.ru/sitemap.xml
+
+# Правила для Яндекса
+User-agent: Yandex
+Allow: /
+Crawl-delay: 1
+
+# Правила для Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Правила для других ботов
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Блокируем мошеннические боты
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Указываем скорость индексирования
+User-agent: *
+Crawl-delay: 1
+Request-rate: 1/1s
